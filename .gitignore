@@ -11,3 +11,6 @@ __pycache__/
 
 # misc user-created
 /build
+
+# PyCharm IDE
+.idea/
